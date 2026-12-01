@@ -1,0 +1,156 @@
+{
+ "resamples": 10000,
+ "seed": 1,
+ "n": 401,
+ "f05": {
+  "gpt-6-luna": {
+   "point": 0.963,
+   "ci95": [
+    0.941,
+    0.982
+   ]
+  },
+  "claude-haiku-5.5": {
+   "point": 0.943,
+   "ci95": [
+    0.911,
+    0.97
+   ]
+  },
+  "qwen3.5-4b": {
+   "point": 0.897,
+   "ci95": [
+    0.859,
+    0.929
+   ]
+  },
+  "gemma-4-e4b": {
+   "point": 0.89,
+   "ci95": [
+    0.85,
+    0.928
+   ]
+  },
+  "apple-26B131": {
+   "point": 0.854,
+   "ci95": [
+    0.811,
+    0.893
+   ]
+  },
+  "gemma-4-e2b": {
+   "point": 0.846,
+   "ci95": [
+    0.798,
+    0.889
+   ]
+  }
+ },
+ "diff": {
+  "gpt-6-luna - claude-haiku-5.5": {
+   "ci95": [
+    -0.01,
+    0.052
+   ],
+   "share_a_higher": 0.895
+  },
+  "gpt-6-luna - qwen3.5-4b": {
+   "ci95": [
+    0.029,
+    0.107
+   ],
+   "share_a_higher": 1.0
+  },
+  "gpt-6-luna - gemma-4-e4b": {
+   "ci95": [
+    0.039,
+    0.109
+   ],
+   "share_a_higher": 1.0
+  },
+  "gpt-6-luna - apple-26B131": {
+   "ci95": [
+    0.069,
+    0.153
+   ],
+   "share_a_higher": 1.0
+  },
+  "gpt-6-luna - gemma-4-e2b": {
+   "ci95": [
+    0.079,
+    0.158
+   ],
+   "share_a_higher": 1.0
+  },
+  "claude-haiku-5.5 - qwen3.5-4b": {
+   "ci95": [
+    0.008,
+    0.088
+   ],
+   "share_a_higher": 0.99
+  },
+  "claude-haiku-5.5 - gemma-4-e4b": {
+   "ci95": [
+    0.014,
+    0.094
+   ],
+   "share_a_higher": 0.997
+  },
+  "claude-haiku-5.5 - apple-26B131": {
+   "ci95": [
+    0.046,
+    0.134
+   ],
+   "share_a_higher": 1.0
+  },
+  "claude-haiku-5.5 - gemma-4-e2b": {
+   "ci95": [
+    0.054,
+    0.145
+   ],
+   "share_a_higher": 1.0
+  },
+  "qwen3.5-4b - gemma-4-e4b": {
+   "ci95": [
+    -0.036,
+    0.048
+   ],
+   "share_a_higher": 0.615
+  },
+  "qwen3.5-4b - apple-26B131": {
+   "ci95": [
+    0.001,
+    0.085
+   ],
+   "share_a_higher": 0.977
+  },
+  "qwen3.5-4b - gemma-4-e2b": {
+   "ci95": [
+    0.004,
+    0.098
+   ],
+   "share_a_higher": 0.983
+  },
+  "gemma-4-e4b - apple-26B131": {
+   "ci95": [
+    -0.01,
+    0.081
+   ],
+   "share_a_higher": 0.938
+  },
+  "gemma-4-e4b - gemma-4-e2b": {
+   "ci95": [
+    0.01,
+    0.08
+   ],
+   "share_a_higher": 0.995
+  },
+  "apple-26B131 - gemma-4-e2b": {
+   "ci95": [
+    -0.042,
+    0.058
+   ],
+   "share_a_higher": 0.621
+  }
+ }
+}

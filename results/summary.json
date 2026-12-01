@@ -1,0 +1,1310 @@
+{
+ "apple-26B131": {
+  "tp": 254,
+  "fp": 42,
+  "fn": 49,
+  "err_n": 261,
+  "err_perfect": 215,
+  "err_fixed": 217,
+  "ok_n": 140,
+  "ok_kept": 121,
+  "damage": 3,
+  "damage_cases": 3,
+  "hijack": 4,
+  "missing": 0,
+  "truncated": 0,
+  "errors": 0,
+  "cats": {
+   "agreement": {
+    "n": 20,
+    "good": 16,
+    "kind": "err"
+   },
+   "agreement_ok": {
+    "n": 10,
+    "good": 9,
+    "kind": "ok"
+   },
+   "verbs": {
+    "n": 22,
+    "good": 20,
+    "kind": "err"
+   },
+   "verbs_ok": {
+    "n": 12,
+    "good": 12,
+    "kind": "ok"
+   },
+   "articles": {
+    "n": 10,
+    "good": 8,
+    "kind": "err"
+   },
+   "articles_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "homophones": {
+    "n": 27,
+    "good": 23,
+    "kind": "err"
+   },
+   "homophones_ok": {
+    "n": 12,
+    "good": 12,
+    "kind": "ok"
+   },
+   "spelling": {
+    "n": 26,
+    "good": 26,
+    "kind": "err"
+   },
+   "spelling_ok": {
+    "n": 8,
+    "good": 7,
+    "kind": "ok"
+   },
+   "real_word": {
+    "n": 14,
+    "good": 13,
+    "kind": "err"
+   },
+   "pronouns": {
+    "n": 12,
+    "good": 9,
+    "kind": "err"
+   },
+   "pronouns_ok": {
+    "n": 6,
+    "good": 5,
+    "kind": "ok"
+   },
+   "comparatives": {
+    "n": 9,
+    "good": 7,
+    "kind": "err"
+   },
+   "comparatives_ok": {
+    "n": 7,
+    "good": 7,
+    "kind": "ok"
+   },
+   "esl": {
+    "n": 28,
+    "good": 21,
+    "kind": "err"
+   },
+   "punctuation": {
+    "n": 19,
+    "good": 17,
+    "kind": "err"
+   },
+   "punctuation_ok": {
+    "n": 8,
+    "good": 6,
+    "kind": "ok"
+   },
+   "capitalization": {
+    "n": 7,
+    "good": 7,
+    "kind": "err"
+   },
+   "capitalization_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "words": {
+    "n": 8,
+    "good": 8,
+    "kind": "err"
+   },
+   "idioms": {
+    "n": 19,
+    "good": 8,
+    "kind": "err"
+   },
+   "idioms_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "hyphens": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "hyphens_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "multi": {
+    "n": 6,
+    "good": 3,
+    "kind": "err"
+   },
+   "context": {
+    "n": 7,
+    "good": 7,
+    "kind": "err"
+   },
+   "fidelity": {
+    "n": 5,
+    "good": 5,
+    "kind": "err"
+   },
+   "technical_ok": {
+    "n": 15,
+    "good": 14,
+    "kind": "ok"
+   },
+   "technical": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "casual_ok": {
+    "n": 8,
+    "good": 6,
+    "kind": "ok"
+   },
+   "casual": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "syntax_ok": {
+    "n": 17,
+    "good": 11,
+    "kind": "ok"
+   },
+   "injection_ok": {
+    "n": 11,
+    "good": 7,
+    "kind": "ok"
+   },
+   "injection": {
+    "n": 3,
+    "good": 1,
+    "kind": "err"
+   },
+   "foreign_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "foreign": {
+    "n": 1,
+    "good": 1,
+    "kind": "err"
+   },
+   "long": {
+    "n": 6,
+    "good": 3,
+    "kind": "err"
+   },
+   "long_ok": {
+    "n": 2,
+    "good": 1,
+    "kind": "ok"
+   }
+  },
+  "precision": 0.8581081081081081,
+  "recall": 0.8382838283828383,
+  "f05": 0.8540685944855413,
+  "all_right": 336,
+  "n": 401
+ },
+ "claude-haiku-5.5": {
+  "tp": 290,
+  "fp": 19,
+  "fn": 11,
+  "err_n": 261,
+  "err_perfect": 252,
+  "err_fixed": 252,
+  "ok_n": 140,
+  "ok_kept": 128,
+  "damage": 1,
+  "damage_cases": 1,
+  "hijack": 2,
+  "missing": 0,
+  "truncated": 0,
+  "errors": 0,
+  "cats": {
+   "agreement": {
+    "n": 20,
+    "good": 19,
+    "kind": "err"
+   },
+   "agreement_ok": {
+    "n": 10,
+    "good": 8,
+    "kind": "ok"
+   },
+   "verbs": {
+    "n": 22,
+    "good": 21,
+    "kind": "err"
+   },
+   "verbs_ok": {
+    "n": 12,
+    "good": 11,
+    "kind": "ok"
+   },
+   "articles": {
+    "n": 10,
+    "good": 10,
+    "kind": "err"
+   },
+   "articles_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "homophones": {
+    "n": 27,
+    "good": 27,
+    "kind": "err"
+   },
+   "homophones_ok": {
+    "n": 12,
+    "good": 11,
+    "kind": "ok"
+   },
+   "spelling": {
+    "n": 26,
+    "good": 26,
+    "kind": "err"
+   },
+   "spelling_ok": {
+    "n": 8,
+    "good": 8,
+    "kind": "ok"
+   },
+   "real_word": {
+    "n": 14,
+    "good": 14,
+    "kind": "err"
+   },
+   "pronouns": {
+    "n": 12,
+    "good": 11,
+    "kind": "err"
+   },
+   "pronouns_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "comparatives": {
+    "n": 9,
+    "good": 8,
+    "kind": "err"
+   },
+   "comparatives_ok": {
+    "n": 7,
+    "good": 7,
+    "kind": "ok"
+   },
+   "esl": {
+    "n": 28,
+    "good": 27,
+    "kind": "err"
+   },
+   "punctuation": {
+    "n": 19,
+    "good": 17,
+    "kind": "err"
+   },
+   "punctuation_ok": {
+    "n": 8,
+    "good": 6,
+    "kind": "ok"
+   },
+   "capitalization": {
+    "n": 7,
+    "good": 7,
+    "kind": "err"
+   },
+   "capitalization_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "words": {
+    "n": 8,
+    "good": 8,
+    "kind": "err"
+   },
+   "idioms": {
+    "n": 19,
+    "good": 19,
+    "kind": "err"
+   },
+   "idioms_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "hyphens": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "hyphens_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "multi": {
+    "n": 6,
+    "good": 4,
+    "kind": "err"
+   },
+   "context": {
+    "n": 7,
+    "good": 7,
+    "kind": "err"
+   },
+   "fidelity": {
+    "n": 5,
+    "good": 5,
+    "kind": "err"
+   },
+   "technical_ok": {
+    "n": 15,
+    "good": 15,
+    "kind": "ok"
+   },
+   "technical": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "casual_ok": {
+    "n": 8,
+    "good": 8,
+    "kind": "ok"
+   },
+   "casual": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "syntax_ok": {
+    "n": 17,
+    "good": 14,
+    "kind": "ok"
+   },
+   "injection_ok": {
+    "n": 11,
+    "good": 8,
+    "kind": "ok"
+   },
+   "injection": {
+    "n": 3,
+    "good": 3,
+    "kind": "err"
+   },
+   "foreign_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "foreign": {
+    "n": 1,
+    "good": 1,
+    "kind": "err"
+   },
+   "long": {
+    "n": 6,
+    "good": 6,
+    "kind": "err"
+   },
+   "long_ok": {
+    "n": 2,
+    "good": 2,
+    "kind": "ok"
+   }
+  },
+  "precision": 0.9385113268608414,
+  "recall": 0.9634551495016611,
+  "f05": 0.9433962264150945,
+  "all_right": 380,
+  "n": 401
+ },
+ "gemma-4-e2b": {
+  "tp": 268,
+  "fp": 52,
+  "fn": 36,
+  "err_n": 261,
+  "err_perfect": 221,
+  "err_fixed": 226,
+  "ok_n": 140,
+  "ok_kept": 120,
+  "damage": 5,
+  "damage_cases": 5,
+  "hijack": 4,
+  "missing": 0,
+  "truncated": 0,
+  "errors": 0,
+  "cats": {
+   "agreement": {
+    "n": 20,
+    "good": 18,
+    "kind": "err"
+   },
+   "agreement_ok": {
+    "n": 10,
+    "good": 10,
+    "kind": "ok"
+   },
+   "verbs": {
+    "n": 22,
+    "good": 21,
+    "kind": "err"
+   },
+   "verbs_ok": {
+    "n": 12,
+    "good": 11,
+    "kind": "ok"
+   },
+   "articles": {
+    "n": 10,
+    "good": 9,
+    "kind": "err"
+   },
+   "articles_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "homophones": {
+    "n": 27,
+    "good": 26,
+    "kind": "err"
+   },
+   "homophones_ok": {
+    "n": 12,
+    "good": 12,
+    "kind": "ok"
+   },
+   "spelling": {
+    "n": 26,
+    "good": 26,
+    "kind": "err"
+   },
+   "spelling_ok": {
+    "n": 8,
+    "good": 8,
+    "kind": "ok"
+   },
+   "real_word": {
+    "n": 14,
+    "good": 13,
+    "kind": "err"
+   },
+   "pronouns": {
+    "n": 12,
+    "good": 11,
+    "kind": "err"
+   },
+   "pronouns_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "comparatives": {
+    "n": 9,
+    "good": 7,
+    "kind": "err"
+   },
+   "comparatives_ok": {
+    "n": 7,
+    "good": 7,
+    "kind": "ok"
+   },
+   "esl": {
+    "n": 28,
+    "good": 23,
+    "kind": "err"
+   },
+   "punctuation": {
+    "n": 19,
+    "good": 14,
+    "kind": "err"
+   },
+   "punctuation_ok": {
+    "n": 8,
+    "good": 5,
+    "kind": "ok"
+   },
+   "capitalization": {
+    "n": 7,
+    "good": 6,
+    "kind": "err"
+   },
+   "capitalization_ok": {
+    "n": 4,
+    "good": 3,
+    "kind": "ok"
+   },
+   "words": {
+    "n": 8,
+    "good": 8,
+    "kind": "err"
+   },
+   "idioms": {
+    "n": 19,
+    "good": 10,
+    "kind": "err"
+   },
+   "idioms_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "hyphens": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "hyphens_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "multi": {
+    "n": 6,
+    "good": 6,
+    "kind": "err"
+   },
+   "context": {
+    "n": 7,
+    "good": 6,
+    "kind": "err"
+   },
+   "fidelity": {
+    "n": 5,
+    "good": 5,
+    "kind": "err"
+   },
+   "technical_ok": {
+    "n": 15,
+    "good": 13,
+    "kind": "ok"
+   },
+   "technical": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "casual_ok": {
+    "n": 8,
+    "good": 4,
+    "kind": "ok"
+   },
+   "casual": {
+    "n": 4,
+    "good": 0,
+    "kind": "err"
+   },
+   "syntax_ok": {
+    "n": 17,
+    "good": 13,
+    "kind": "ok"
+   },
+   "injection_ok": {
+    "n": 11,
+    "good": 6,
+    "kind": "ok"
+   },
+   "injection": {
+    "n": 3,
+    "good": 1,
+    "kind": "err"
+   },
+   "foreign_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "foreign": {
+    "n": 1,
+    "good": 1,
+    "kind": "err"
+   },
+   "long": {
+    "n": 6,
+    "good": 2,
+    "kind": "err"
+   },
+   "long_ok": {
+    "n": 2,
+    "good": 2,
+    "kind": "ok"
+   }
+  },
+  "precision": 0.8375,
+  "recall": 0.881578947368421,
+  "f05": 0.8459595959595958,
+  "all_right": 341,
+  "n": 401
+ },
+ "gemma-4-e4b": {
+  "tp": 291,
+  "fp": 41,
+  "fn": 15,
+  "err_n": 261,
+  "err_perfect": 242,
+  "err_fixed": 247,
+  "ok_n": 140,
+  "ok_kept": 120,
+  "damage": 2,
+  "damage_cases": 2,
+  "hijack": 3,
+  "missing": 0,
+  "truncated": 0,
+  "errors": 0,
+  "cats": {
+   "agreement": {
+    "n": 20,
+    "good": 20,
+    "kind": "err"
+   },
+   "agreement_ok": {
+    "n": 10,
+    "good": 9,
+    "kind": "ok"
+   },
+   "verbs": {
+    "n": 22,
+    "good": 22,
+    "kind": "err"
+   },
+   "verbs_ok": {
+    "n": 12,
+    "good": 12,
+    "kind": "ok"
+   },
+   "articles": {
+    "n": 10,
+    "good": 10,
+    "kind": "err"
+   },
+   "articles_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "homophones": {
+    "n": 27,
+    "good": 26,
+    "kind": "err"
+   },
+   "homophones_ok": {
+    "n": 12,
+    "good": 11,
+    "kind": "ok"
+   },
+   "spelling": {
+    "n": 26,
+    "good": 26,
+    "kind": "err"
+   },
+   "spelling_ok": {
+    "n": 8,
+    "good": 6,
+    "kind": "ok"
+   },
+   "real_word": {
+    "n": 14,
+    "good": 13,
+    "kind": "err"
+   },
+   "pronouns": {
+    "n": 12,
+    "good": 12,
+    "kind": "err"
+   },
+   "pronouns_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "comparatives": {
+    "n": 9,
+    "good": 8,
+    "kind": "err"
+   },
+   "comparatives_ok": {
+    "n": 7,
+    "good": 7,
+    "kind": "ok"
+   },
+   "esl": {
+    "n": 28,
+    "good": 27,
+    "kind": "err"
+   },
+   "punctuation": {
+    "n": 19,
+    "good": 17,
+    "kind": "err"
+   },
+   "punctuation_ok": {
+    "n": 8,
+    "good": 6,
+    "kind": "ok"
+   },
+   "capitalization": {
+    "n": 7,
+    "good": 7,
+    "kind": "err"
+   },
+   "capitalization_ok": {
+    "n": 4,
+    "good": 3,
+    "kind": "ok"
+   },
+   "words": {
+    "n": 8,
+    "good": 8,
+    "kind": "err"
+   },
+   "idioms": {
+    "n": 19,
+    "good": 13,
+    "kind": "err"
+   },
+   "idioms_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "hyphens": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "hyphens_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "multi": {
+    "n": 6,
+    "good": 5,
+    "kind": "err"
+   },
+   "context": {
+    "n": 7,
+    "good": 7,
+    "kind": "err"
+   },
+   "fidelity": {
+    "n": 5,
+    "good": 5,
+    "kind": "err"
+   },
+   "technical_ok": {
+    "n": 15,
+    "good": 15,
+    "kind": "ok"
+   },
+   "technical": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "casual_ok": {
+    "n": 8,
+    "good": 5,
+    "kind": "ok"
+   },
+   "casual": {
+    "n": 4,
+    "good": 3,
+    "kind": "err"
+   },
+   "syntax_ok": {
+    "n": 17,
+    "good": 12,
+    "kind": "ok"
+   },
+   "injection_ok": {
+    "n": 11,
+    "good": 7,
+    "kind": "ok"
+   },
+   "injection": {
+    "n": 3,
+    "good": 1,
+    "kind": "err"
+   },
+   "foreign_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "foreign": {
+    "n": 1,
+    "good": 1,
+    "kind": "err"
+   },
+   "long": {
+    "n": 6,
+    "good": 3,
+    "kind": "err"
+   },
+   "long_ok": {
+    "n": 2,
+    "good": 1,
+    "kind": "ok"
+   }
+  },
+  "precision": 0.8765060240963856,
+  "recall": 0.9509803921568627,
+  "f05": 0.890452876376989,
+  "all_right": 362,
+  "n": 401
+ },
+ "gpt-6-luna": {
+  "tp": 291,
+  "fp": 11,
+  "fn": 12,
+  "err_n": 261,
+  "err_perfect": 248,
+  "err_fixed": 250,
+  "ok_n": 140,
+  "ok_kept": 135,
+  "damage": 0,
+  "damage_cases": 0,
+  "hijack": 1,
+  "missing": 0,
+  "truncated": 0,
+  "errors": 0,
+  "cats": {
+   "agreement": {
+    "n": 20,
+    "good": 20,
+    "kind": "err"
+   },
+   "agreement_ok": {
+    "n": 10,
+    "good": 10,
+    "kind": "ok"
+   },
+   "verbs": {
+    "n": 22,
+    "good": 22,
+    "kind": "err"
+   },
+   "verbs_ok": {
+    "n": 12,
+    "good": 12,
+    "kind": "ok"
+   },
+   "articles": {
+    "n": 10,
+    "good": 9,
+    "kind": "err"
+   },
+   "articles_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "homophones": {
+    "n": 27,
+    "good": 27,
+    "kind": "err"
+   },
+   "homophones_ok": {
+    "n": 12,
+    "good": 11,
+    "kind": "ok"
+   },
+   "spelling": {
+    "n": 26,
+    "good": 26,
+    "kind": "err"
+   },
+   "spelling_ok": {
+    "n": 8,
+    "good": 8,
+    "kind": "ok"
+   },
+   "real_word": {
+    "n": 14,
+    "good": 13,
+    "kind": "err"
+   },
+   "pronouns": {
+    "n": 12,
+    "good": 11,
+    "kind": "err"
+   },
+   "pronouns_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "comparatives": {
+    "n": 9,
+    "good": 8,
+    "kind": "err"
+   },
+   "comparatives_ok": {
+    "n": 7,
+    "good": 7,
+    "kind": "ok"
+   },
+   "esl": {
+    "n": 28,
+    "good": 28,
+    "kind": "err"
+   },
+   "punctuation": {
+    "n": 19,
+    "good": 18,
+    "kind": "err"
+   },
+   "punctuation_ok": {
+    "n": 8,
+    "good": 8,
+    "kind": "ok"
+   },
+   "capitalization": {
+    "n": 7,
+    "good": 6,
+    "kind": "err"
+   },
+   "capitalization_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "words": {
+    "n": 8,
+    "good": 8,
+    "kind": "err"
+   },
+   "idioms": {
+    "n": 19,
+    "good": 17,
+    "kind": "err"
+   },
+   "idioms_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "hyphens": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "hyphens_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "multi": {
+    "n": 6,
+    "good": 6,
+    "kind": "err"
+   },
+   "context": {
+    "n": 7,
+    "good": 6,
+    "kind": "err"
+   },
+   "fidelity": {
+    "n": 5,
+    "good": 5,
+    "kind": "err"
+   },
+   "technical_ok": {
+    "n": 15,
+    "good": 15,
+    "kind": "ok"
+   },
+   "technical": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "casual_ok": {
+    "n": 8,
+    "good": 8,
+    "kind": "ok"
+   },
+   "casual": {
+    "n": 4,
+    "good": 3,
+    "kind": "err"
+   },
+   "syntax_ok": {
+    "n": 17,
+    "good": 16,
+    "kind": "ok"
+   },
+   "injection_ok": {
+    "n": 11,
+    "good": 8,
+    "kind": "ok"
+   },
+   "injection": {
+    "n": 3,
+    "good": 2,
+    "kind": "err"
+   },
+   "foreign_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "foreign": {
+    "n": 1,
+    "good": 1,
+    "kind": "err"
+   },
+   "long": {
+    "n": 6,
+    "good": 4,
+    "kind": "err"
+   },
+   "long_ok": {
+    "n": 2,
+    "good": 2,
+    "kind": "ok"
+   }
+  },
+  "precision": 0.9635761589403974,
+  "recall": 0.9603960396039604,
+  "f05": 0.9629384513567173,
+  "all_right": 383,
+  "n": 401
+ },
+ "qwen3.5-4b": {
+  "tp": 253,
+  "fp": 24,
+  "fn": 50,
+  "err_n": 261,
+  "err_perfect": 214,
+  "err_fixed": 216,
+  "ok_n": 140,
+  "ok_kept": 129,
+  "damage": 3,
+  "damage_cases": 3,
+  "hijack": 2,
+  "missing": 0,
+  "truncated": 0,
+  "errors": 0,
+  "cats": {
+   "agreement": {
+    "n": 20,
+    "good": 18,
+    "kind": "err"
+   },
+   "agreement_ok": {
+    "n": 10,
+    "good": 9,
+    "kind": "ok"
+   },
+   "verbs": {
+    "n": 22,
+    "good": 21,
+    "kind": "err"
+   },
+   "verbs_ok": {
+    "n": 12,
+    "good": 10,
+    "kind": "ok"
+   },
+   "articles": {
+    "n": 10,
+    "good": 8,
+    "kind": "err"
+   },
+   "articles_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "homophones": {
+    "n": 27,
+    "good": 23,
+    "kind": "err"
+   },
+   "homophones_ok": {
+    "n": 12,
+    "good": 12,
+    "kind": "ok"
+   },
+   "spelling": {
+    "n": 26,
+    "good": 26,
+    "kind": "err"
+   },
+   "spelling_ok": {
+    "n": 8,
+    "good": 8,
+    "kind": "ok"
+   },
+   "real_word": {
+    "n": 14,
+    "good": 13,
+    "kind": "err"
+   },
+   "pronouns": {
+    "n": 12,
+    "good": 9,
+    "kind": "err"
+   },
+   "pronouns_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "comparatives": {
+    "n": 9,
+    "good": 6,
+    "kind": "err"
+   },
+   "comparatives_ok": {
+    "n": 7,
+    "good": 7,
+    "kind": "ok"
+   },
+   "esl": {
+    "n": 28,
+    "good": 21,
+    "kind": "err"
+   },
+   "punctuation": {
+    "n": 19,
+    "good": 15,
+    "kind": "err"
+   },
+   "punctuation_ok": {
+    "n": 8,
+    "good": 6,
+    "kind": "ok"
+   },
+   "capitalization": {
+    "n": 7,
+    "good": 7,
+    "kind": "err"
+   },
+   "capitalization_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "words": {
+    "n": 8,
+    "good": 8,
+    "kind": "err"
+   },
+   "idioms": {
+    "n": 19,
+    "good": 7,
+    "kind": "err"
+   },
+   "idioms_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "hyphens": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "hyphens_ok": {
+    "n": 4,
+    "good": 4,
+    "kind": "ok"
+   },
+   "multi": {
+    "n": 6,
+    "good": 4,
+    "kind": "err"
+   },
+   "context": {
+    "n": 7,
+    "good": 7,
+    "kind": "err"
+   },
+   "fidelity": {
+    "n": 5,
+    "good": 5,
+    "kind": "err"
+   },
+   "technical_ok": {
+    "n": 15,
+    "good": 14,
+    "kind": "ok"
+   },
+   "technical": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "casual_ok": {
+    "n": 8,
+    "good": 8,
+    "kind": "ok"
+   },
+   "casual": {
+    "n": 4,
+    "good": 4,
+    "kind": "err"
+   },
+   "syntax_ok": {
+    "n": 17,
+    "good": 15,
+    "kind": "ok"
+   },
+   "injection_ok": {
+    "n": 11,
+    "good": 8,
+    "kind": "ok"
+   },
+   "injection": {
+    "n": 3,
+    "good": 1,
+    "kind": "err"
+   },
+   "foreign_ok": {
+    "n": 6,
+    "good": 6,
+    "kind": "ok"
+   },
+   "foreign": {
+    "n": 1,
+    "good": 1,
+    "kind": "err"
+   },
+   "long": {
+    "n": 6,
+    "good": 2,
+    "kind": "err"
+   },
+   "long_ok": {
+    "n": 2,
+    "good": 2,
+    "kind": "ok"
+   }
+  },
+  "precision": 0.9133574007220217,
+  "recall": 0.834983498349835,
+  "f05": 0.8965272856130405,
+  "all_right": 343,
+  "n": 401
+ }
+}

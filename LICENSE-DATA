@@ -1,0 +1,14 @@
+Copyright (c) 2026 Meboki
+
+The benchmark data in this repository (cases.py's case text and references,
+cases.jsonl, report.md and everything in results/) is licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You may share and adapt it for any purpose, including commercially, as long as
+you give appropriate credit (for example: "LLM grammar benchmark by Meboki,
+https://github.com/mebokihq/llm-grammar-bench"), link to the licence, and say
+if you changed it.
+
+Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+Model outputs in results/ were produced by the models named in each file; their
+providers' terms may also apply to those outputs.

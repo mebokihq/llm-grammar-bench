@@ -1,0 +1,5 @@
+models/
+apple/kit/
+apple/*.zip
+__pycache__/
+.DS_Store
